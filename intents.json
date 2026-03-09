@@ -2,34 +2,30 @@
   "intents": [
     {
       "tag": "greeting",
-      "patterns": [
-        "Hi",
-        "Hey",
-        "How are you",
-        "Is anyone there?",
-        "Hello",
-        "Good day"
-      ],
+      "patterns": ["Hi", "Hey", "How are you", "Is anyone there?", "Hello", "Good day"],
       "responses": [
-        "Hey :-)",
-        "Hello, thanks for visiting",
-        "Hi there, what can I do for you?",
-        "Hi there, how can I help?"
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Hey! Welcome."
       ]
     },
     {
       "tag": "goodbye",
       "patterns": ["Bye", "See you later", "Goodbye"],
       "responses": [
-        "See you later, thanks for visiting",
-        "Have a nice day",
-        "Bye! Come back again soon."
+        "See you later, thanks for visiting.",
+        "Have a nice day!",
+        "Goodbye!"
       ]
     },
     {
       "tag": "thanks",
       "patterns": ["Thanks", "Thank you", "That's helpful", "Thank's a lot!"],
-      "responses": ["Happy to help!", "Any time!", "My pleasure"]
+      "responses": [
+        "Happy to help!",
+        "Any time!",
+        "My pleasure!"
+      ]
     },
     {
       "tag": "items",
@@ -39,8 +35,8 @@
         "What do you sell?"
       ],
       "responses": [
-        "We sell coffee and tea",
-        "We have coffee and tea"
+        "We sell coffee and tea.",
+        "Our shop offers coffee and tea."
       ]
     },
     {
@@ -52,8 +48,8 @@
         "Are you cash only?"
       ],
       "responses": [
-        "We accept VISA, Mastercard and Paypal",
-        "We accept most major credit cards, and Paypal"
+        "We accept VISA, Mastercard and Paypal.",
+        "We accept most major credit cards and Paypal."
       ]
     },
     {
@@ -64,20 +60,131 @@
         "When do I get my delivery?"
       ],
       "responses": [
-        "Delivery takes 2-4 days",
-        "Shipping takes 2-4 days"
+        "Delivery usually takes 2–4 days.",
+        "Shipping normally takes about 2–4 days."
+      ]
+    },
+
+    {
+      "tag": "employee_info",
+      "patterns": [
+        "Who are the employees?",
+        "Tell me about your employees",
+        "Who works here?",
+        "Do you have staff?"
+      ],
+      "responses": [
+        "Our employees manage orders, assist customers, and handle deliveries.",
+        "We have trained staff members who help with customer service and operations."
       ]
     },
     {
-      "tag": "funny",
+      "tag": "employee_roles",
       "patterns": [
-        "Tell me a joke!",
-        "Tell me something funny!",
-        "Do you know a joke?"
+        "What roles do employees have?",
+        "What do employees do?",
+        "What are the staff responsibilities?"
       ],
       "responses": [
-        "Why did the hipster burn his mouth? He drank the coffee before it was cool.",
-        "What did the buffalo say when his son left for college? Bison."
+        "Employees help with customer service, order management, and inventory.",
+        "Our staff handle customer support, sales, and delivery coordination."
+      ]
+    },
+
+    {
+      "tag": "user_account",
+      "patterns": [
+        "How can I create an account?",
+        "Do users need to register?",
+        "How do I sign up?"
+      ],
+      "responses": [
+        "You can create an account by registering with your email.",
+        "Users can sign up easily on our website."
+      ]
+    },
+    {
+      "tag": "user_help",
+      "patterns": [
+        "I need help",
+        "Can you help me?",
+        "I have a problem"
+      ],
+      "responses": [
+        "Sure! How can I assist you?",
+        "I'm here to help. Please tell me what you need."
+      ]
+    },
+
+    {
+      "tag": "place_order",
+      "patterns": [
+        "I want to place an order",
+        "Can I place an order?",
+        "I'd like to order something",
+        "I want to buy something"
+      ],
+      "responses": [
+        "Sure! What would you like to order? Coffee or tea?",
+        "Of course! Please tell me your order."
+      ]
+    },
+    {
+      "tag": "order_coffee",
+      "patterns": [
+        "I would like to order coffee",
+        "Can I order coffee?",
+        "I want coffee",
+        "Give me a coffee",
+        "I'd like coffee"
+      ],
+      "responses": [
+        "Coffee added to your order!",
+        "Sure! Coffee has been added.",
+        "Your coffee order has been noted."
+      ]
+    },
+    {
+      "tag": "order_tea",
+      "patterns": [
+        "I would like to order tea",
+        "Can I order tea?",
+        "I want tea",
+        "Give me tea",
+        "I'd like tea"
+      ],
+      "responses": [
+        "Tea added to your order!",
+        "Sure! Tea has been added.",
+        "Your tea order has been noted."
+      ]
+    },
+
+    {
+      "tag": "order_total",
+      "patterns": [
+        "What is the total payment?",
+        "How much do I need to pay?",
+        "What is my total bill?",
+        "How much does my order cost?"
+      ],
+      "responses": [
+        "The total amount will depend on the items ordered.",
+        "Your final payment will be calculated at checkout."
+      ]
+    },
+
+    {
+      "tag": "confirm_order",
+      "patterns": [
+        "Confirm my order",
+        "Place the order",
+        "Finish my order",
+        "Complete my order"
+      ],
+      "responses": [
+        "Your order has been confirmed. Thank you!",
+        "Order confirmed! Your items will be prepared shortly."
       ]
     }
   ]
